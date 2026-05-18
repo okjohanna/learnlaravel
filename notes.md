@@ -44,3 +44,5 @@ Migratsioonile panna kirjeldav nimi, nt: _add_status_to_ideas_table_
 ## DIGGING DEEPER
 
 **19. episood** - Vite dev server | @vite directive
+
+**20. episood** - Email notificationi saatmine | mailpit
