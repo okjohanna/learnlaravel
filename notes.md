@@ -46,3 +46,6 @@ Migratsioonile panna kirjeldav nimi, nt: _add_status_to_ideas_table_
 **19. episood** - Vite dev server | @vite directive
 
 **20. episood** - Email notificationi saatmine | mailpit
+
+**21. episood** - Queued jobs | creating & logging a job | queued jobs in da database | taskid, mis võiksid tehtud saada tagataustal: queueda. Nt email notificationite puhul, siin projektis App\Notifications\IdeaPublished.php `class IdeaPublished extends Notification implements ShouldQueue` | 
+.envis vaadata, et QUEUE_CONNECTION ei oleks sync
