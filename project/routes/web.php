@@ -11,7 +11,7 @@ use App\Common\Helpers;
 use App\Providers\AppServiceProvider;
 
 Route::get('/', function () {
-    return 'Placeholder for home.';
+    return 'Welcome to the home page.';
 });
 
 // Ideas

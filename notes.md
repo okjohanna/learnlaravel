@@ -47,5 +47,7 @@ Migratsioonile panna kirjeldav nimi, nt: _add_status_to_ideas_table_
 
 **20. episood** - Email notificationi saatmine | mailpit
 
-**21. episood** - Queued jobs | creating & logging a job | queued jobs in da database | taskid, mis võiksid tehtud saada tagataustal: queueda. Nt email notificationite puhul, siin projektis App\Notifications\IdeaPublished.php `class IdeaPublished extends Notification implements ShouldQueue` | 
+**21. episood** - Queued jobs | creating & logging a job | queued jobs default in database, mis on hea | taskid, mis võiksid tehtud saada tagataustal: queueda. Nt email notificationite puhul, siin projektis App\Notifications\IdeaPublished.php `class IdeaPublished extends Notification implements ShouldQueue` | 
 .envis vaadata, et QUEUE_CONNECTION ei oleks sync
+
+**22. episood** - Pest | unit vs feature\browser\acceptance tests | testi koostamine | `php artisan test path/to/test.php` toimis, Pest jamab veidi, vb ei meeldi pest-plugin-arch'ile midagi, võimalik et hostil mõned dependencyd puudu
